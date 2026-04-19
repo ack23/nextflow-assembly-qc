@@ -1,0 +1,2 @@
+sample,fastq_1,fastq_2
+listeria_test,test_data/listeria_R1.fastq.gz,test_data/listeria_R2.fastq.gz
